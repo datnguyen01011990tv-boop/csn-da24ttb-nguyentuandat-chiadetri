@@ -39,7 +39,7 @@ Trường Kỹ thuật và Công nghệ – Khoa Công nghệ thông tin, Trư�
   ```bash```
   gcc -std=c99 -Wall -Wextra -pedantic -O2 chia_de_tri.c -o chia_de_tri
 
-  ## 6. Tài liệu tham khảo
+## 6. Tài liệu tham khảo
 - Tài liệu đính kèm trong `thesis/refs/`:
   - `TAI LIEU GIANG DAY (CTDLGT1).pdf` — Tài liệu giảng dạy môn Cấu trúc dữ liệu và giải thuật 1 (Trường Đại học Trà Vinh).
   - `TAI LIEU GIANG DAY (CTDLGT2).pdf` — Tài liệu giảng dạy môn Cấu trúc dữ liệu và giải thuật 2 (Trường Đại học Trà Vinh).
